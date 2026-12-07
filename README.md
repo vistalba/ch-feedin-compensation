@@ -15,7 +15,8 @@ but has no Home Assistant dependency.
 - **Day-ahead spot prices CH** from ENTSO-E (token) with Energy-Charts as
   fallback (no token, CC BY 4.0). 15 and 60 minute resolutions.
 - **EUR/CHF daily rates** from the SNB RSS feed (11:00 rates), ECB reference
-  rate as labelled fallback for days without a stored SNB rate.
+  rate as labelled fallback for days without a stored SNB rate (see
+  [Exchange rates](#exchange-rates)).
 - **Time-versioned legal rules**:
   | Rule | Period | Compensation per kWh |
   |---|---|---|
@@ -31,6 +32,26 @@ but has no Home Assistant dependency.
   VAT.
 - **Back-fill planning** for cumulative statistics (rewrite from a start hour,
   invariant check).
+
+## Exchange rates
+
+Art. 12 para. 1 EnV (from 2027) requires the SNB daily rate of the delivery
+day; on weekends and bank holidays the rate of the last working day applies.
+`FxTable.rate_for()` implements this lookback (at most 10 days).
+
+| Client | Rate | Coverage |
+|---|---|---|
+| `SnbRssFxClient` | SNB, 11:00 | last 7 working days only |
+| `EcbFxClient` | ECB reference rate, 14:15 | full history |
+
+`FallbackFxSource` merges both (SNB wins per day). Because the SNB feed is
+short, callers should persist the rates they receive (the Home Assistant
+integration does). Hours priced with an ECB rate get the warning
+`fx_substitute`; hours whose delivery-day rate is not yet published get
+`fx_provisional`.
+
+In a sample of 7 working days (26 Nov – 4 Dec 2026) SNB and ECB rates differed
+by 0.07 % on average and 0.34 % at most.
 
 ## Example
 
