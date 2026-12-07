@@ -1,0 +1,32 @@
+# Dependabot configuration.
+# - github-actions: actions used in the workflows
+# - pip:            pyproject.toml; lower bounds of runtime dependencies are
+#                   raised only if a new version falls outside them
+version: 2
+
+updates:
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: daily
+      time: "05:00"
+      timezone: Europe/Zurich
+    commit-message:
+      prefix: "chore(ci)"
+    groups:
+      github-actions:
+        patterns: ["*"]
+
+  - package-ecosystem: pip
+    directory: "/"
+    schedule:
+      interval: weekly
+      day: monday
+      time: "05:00"
+      timezone: Europe/Zurich
+    versioning-strategy: increase-if-necessary
+    commit-message:
+      prefix: "chore(deps)"
+    groups:
+      python-packages:
+        patterns: ["*"]
