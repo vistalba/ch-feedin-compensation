@@ -1,0 +1,912 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:cb="http://www.cbwiki.net/wiki/index.php/Specification_1.2/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" version="2.0">
+  <channel>
+    <atom:link href="https://www.snb.ch/public/rss/de/exchangeRates" rel="self" type="application/rss+xml" />
+    <title>Devisenkurse</title>
+    <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+    <description>Schweizerische Nationalbank (SNB): Devisenkurse (Ankauf Zürich 11 Uhr)</description>
+    <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+    <dc:date>2026-12-04T12:08:53Z</dc:date>
+    <dcterms:created>2026-12-07T07:35:02Z</dcterms:created>
+    <dcterms:license>https://www.snb.ch/de/srv/disclaimer</dcterms:license>
+    <dc:publisher>SNB</dc:publisher>
+    <dc:date>2026-12-07T07:35:02Z</dc:date>
+    <dc:rights>Copyright © Schweizerische Nationalbank, Zürich (Schweiz) 2026</dc:rights>
+    <item>
+      <title>CH: 0,9227 CHF = 1 EUR 2026-12-04 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 EUR = 0,9227 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,9227</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>EUR</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-04</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 1,1037 CHF = 1 GBP 2026-12-04 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 GBP = 1,1037 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>1,1037</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>GBP</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-04</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,8540 CHF = 1 USD 2026-12-04 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 USD = 0,8540 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,8540</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>USD</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-04</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,5303 CHF = 100 JPY 2026-12-04 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>100 JPY = 0,5303 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,5303</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>-2</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>JPY</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-04</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,9189 CHF = 1 EUR 2026-12-03 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 EUR = 0,9189 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,9189</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>EUR</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-03</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 1,1006 CHF = 1 GBP 2026-12-03 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 GBP = 1,1006 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>1,1006</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>GBP</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-03</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,8485 CHF = 1 USD 2026-12-03 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 USD = 0,8485 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,8485</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>USD</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-03</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,5291 CHF = 100 JPY 2026-12-03 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>100 JPY = 0,5291 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,5291</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>-2</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>JPY</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-03</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,9223 CHF = 1 EUR 2026-12-02 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 EUR = 0,9223 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,9223</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>EUR</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-02</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 1,1052 CHF = 1 GBP 2026-12-02 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 GBP = 1,1052 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>1,1052</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>GBP</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-02</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,8491 CHF = 1 USD 2026-12-02 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 USD = 0,8491 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,8491</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>USD</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-02</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,5264 CHF = 100 JPY 2026-12-02 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>100 JPY = 0,5264 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,5264</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>-2</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>JPY</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-02</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,9162 CHF = 1 EUR 2026-12-01 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 EUR = 0,9162 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,9162</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>EUR</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-01</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 1,0977 CHF = 1 GBP 2026-12-01 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 GBP = 1,0977 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>1,0977</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>GBP</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-01</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,8392 CHF = 1 USD 2026-12-01 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 USD = 0,8392 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,8392</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>USD</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-01</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,5252 CHF = 100 JPY 2026-12-01 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>100 JPY = 0,5252 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,5252</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>-2</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>JPY</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-12-01</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,9153 CHF = 1 EUR 2026-11-30 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 EUR = 0,9153 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,9153</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>EUR</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-11-30</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 1,0972 CHF = 1 GBP 2026-11-30 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 GBP = 1,0972 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>1,0972</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>GBP</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-11-30</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,8397 CHF = 1 USD 2026-11-30 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 USD = 0,8397 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,8397</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>USD</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-11-30</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,5256 CHF = 100 JPY 2026-11-30 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>100 JPY = 0,5256 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,5256</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>-2</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>JPY</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-11-30</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,9159 CHF = 1 EUR 2026-11-27 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 EUR = 0,9159 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,9159</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>EUR</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-11-27</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 1,0968 CHF = 1 GBP 2026-11-27 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 GBP = 1,0968 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>1,0968</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>GBP</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-11-27</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,8356 CHF = 1 USD 2026-11-27 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 USD = 0,8356 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,8356</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>USD</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-11-27</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,5238 CHF = 100 JPY 2026-11-27 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>100 JPY = 0,5238 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,5238</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>-2</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>JPY</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-11-27</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,9145 CHF = 1 EUR 2026-11-26 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 EUR = 0,9145 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,9145</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>EUR</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-11-26</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 1,0926 CHF = 1 GBP 2026-11-26 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 GBP = 1,0926 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>1,0926</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>GBP</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-11-26</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,8335 CHF = 1 USD 2026-11-26 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>1 USD = 0,8335 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,8335</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>1</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>USD</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-11-26</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+    <item>
+      <title>CH: 0,5234 CHF = 100 JPY 2026-11-26 Tägliche Kurse (11:00)</title>
+      <link>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</link>
+      <description>100 JPY = 0,5234 CHF (Tägliche Kurse (11:00); 2026-12-04T13:08:53+01:00)</description>
+      <pubDate>Fri, 04 Dec 2026 12:08:53 GMT</pubDate>
+      <guid>https://www.snb.ch/de/srv/current_interest_exchange_rates#t01</guid>
+      <dc:date>2026-12-04T12:08:53Z</dc:date>
+      <dc:language>de</dc:language>
+      <cb:statistics rdf:parseType="Resource">
+        <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Statistics" />
+        <cb:country>CH</cb:country>
+        <cb:institutionAbbrev>SNB</cb:institutionAbbrev>
+        <cb:exchangeRate rdf:parseType="Resource">
+          <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ExchangeRate" />
+          <cb:observation rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#Observation" />
+            <cb:value>0,5234</cb:value>
+            <cb:unit>CHF</cb:unit>
+            <cb:unit_mult>-2</cb:unit_mult>
+            <cb:decimals>4</cb:decimals>
+          </cb:observation>
+          <cb:baseCurrency>CHF</cb:baseCurrency>
+          <cb:targetCurrency>JPY</cb:targetCurrency>
+          <cb:rateType>Tägliche Kurse (11:00)</cb:rateType>
+          <cb:observationPeriod rdf:parseType="Resource">
+            <rdf:type rdf:resource="http://www.cbwiki.net/wiki/index.php/RSS-CB_1.2_RDF_Schema#ObservationPeriod" />
+            <cb:frequency>daily</cb:frequency>
+            <cb:period>2026-11-26</cb:period>
+          </cb:observationPeriod>
+        </cb:exchangeRate>
+      </cb:statistics>
+    </item>
+  </channel>
+</rss>

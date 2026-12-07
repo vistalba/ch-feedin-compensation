@@ -1,0 +1,63 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ch-feedin-compensation"
+version = "0.1.0a1"
+description = "Swiss feed-in compensation: BFE reference market prices, day-ahead spot prices and legal rules (EnG/EnV)."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.13"
+authors = [{ name = "vistalba" }]
+keywords = ["switzerland", "energy", "photovoltaic", "feed-in", "home-assistant"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Framework :: AsyncIO",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Typing :: Typed",
+]
+dependencies = ["aiohttp>=3.10"]
+
+[project.optional-dependencies]
+test = [
+    "mypy>=1.11",
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+    "pytest-cov>=5",
+    "ruff>=0.6",
+]
+
+[project.urls]
+Homepage = "https://github.com/vistalba/ch-feedin-compensation"
+Issues = "https://github.com/vistalba/ch-feedin-compensation/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ch_feedin_compensation"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+addopts = "--cov=ch_feedin_compensation --cov-report=term-missing"
+
+[tool.mypy]
+strict = true
+python_version = "3.13"
+files = ["src", "tests"]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 88
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF", "DTZ", "ASYNC", "PL", "PT", "D"]
+ignore = ["D203", "D213", "PLR0913", "PLR0917", "PLR2004", "PLR0911", "PLR0912"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D", "PLR2004", "DTZ001", "E501", "RUF001", "RUF002"]
